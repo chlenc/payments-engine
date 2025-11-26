@@ -1,0 +1,12 @@
+type,client,tx,amount
+deposit,6,30,6.0
+withdrawal,6,31,2.5
+dispute,5,30,
+dispute,6,999,
+dispute,6,30,
+resolve,6,30,
+chargeback,6,30,
+dispute,6,30,
+chargeback,6,30,
+deposit,6,32,1.0
+foo,6,33,7.0
